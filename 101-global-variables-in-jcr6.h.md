@@ -1,6 +1,6 @@
 # jcr6.h Globals
 
-These are global variables reserved for JCR6 which you can read and modify in order to either get information from JCR6. 
+These are global variables reserved for JCR6 which you can read and modify in order to either get information from JCR6 or to configure JCR6
 
 
 ### extern bool jcr6_autodel;
