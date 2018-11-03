@@ -6,6 +6,8 @@ Before your program quits it'll be wise to put in `jcr6_dispose();` and this wil
 
 A quick overview of how a program using JCR6 can look:
 ~~~C
+#include "jcr6.h" // change this line according to where you located jcr6.h
+
 int main(void){
   jcr6_init();
   jcr6_TDir mydir = jcr6_Dir("myjcrfile.jcr");
